@@ -1,0 +1,6 @@
+@SockSavvy_HostAddress = http://localhost:5094
+
+GET {{SockSavvy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
